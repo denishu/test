@@ -4,7 +4,13 @@
 
 def filter_orders(order_ids):
     # TODO: Write your logic here
-    pass
+    evens = []
+    for id in order_ids: 
+        if id % 2 == 0 and id > 100: 
+            evens.append(id)
+    
+    evens.sort(reverse=True)
+    return evens
 
 # Test Case
 test_data = [10, 105, 120, 44, 202, 300, 75, 110]
